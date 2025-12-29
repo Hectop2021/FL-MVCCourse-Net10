@@ -64,5 +64,14 @@ namespace WebApp.Controllers
             productViewModel.Categories = CategoriesRepository.GetCategories();
             return View(productViewModel);
         }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public IActionResult Delete(int id) 
+        {
+            ProductsRepository.DeleteProduct(id);
+            return RedirectToAction(nameof(Index));
+        }
+
     }
 }
