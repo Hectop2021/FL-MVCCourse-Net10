@@ -73,5 +73,12 @@ namespace WebApp.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+        public IActionResult ProductsByCategoryPartial(int categoryId)
+        {
+            var products = ProductsRepository.GetProductsByCategoryId(categoryId);
+
+            return PartialView("_Products", products);
+        }
+
     }
 }
