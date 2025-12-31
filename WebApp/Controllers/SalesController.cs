@@ -22,6 +22,7 @@ namespace WebApp.Controllers
         }
 
         [HttpPost]
+        [ValidateAntiForgeryToken]
         public IActionResult Sell(SalesViewModel salesViewModel)
         {
             if (ModelState.IsValid)
