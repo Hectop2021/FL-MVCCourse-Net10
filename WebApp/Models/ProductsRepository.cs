@@ -1,4 +1,6 @@
-﻿namespace WebApp.Models
+﻿using CoreBusiness;
+
+namespace WebApp.Models
 {
     public class ProductsRepository
     {

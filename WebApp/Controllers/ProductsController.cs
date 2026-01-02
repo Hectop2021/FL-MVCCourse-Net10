@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using CoreBusiness;
+using Microsoft.AspNetCore.Mvc;
 using WebApp.Models;
 using WebApp.ViewModels;
 

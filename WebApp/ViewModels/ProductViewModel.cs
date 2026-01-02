@@ -1,4 +1,5 @@
-﻿using WebApp.Models;
+﻿using CoreBusiness;
+using WebApp.Models;
 
 namespace WebApp.ViewModels
 {
