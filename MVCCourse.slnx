@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="CoreBusiness/CoreBusiness.csproj" Id="6620f155-fade-45c3-9e11-e3ef41db49b0" />
+  <Project Path="UseCases/UseCases.csproj" Id="e355c611-2d1a-4ec9-a1f0-24817764dcf6" />
   <Project Path="WebApp/WebApp.csproj" />
 </Solution>
