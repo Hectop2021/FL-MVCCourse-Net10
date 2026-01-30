@@ -19,7 +19,7 @@ if (builder.Environment.IsEnvironment("QA"))
 
 builder.Services.AddDbContext<AccountContext>(options =>
 {
-    options.UseSqlServer(builder.Configuration.GetConnectionString("MarketManagement"));
+	options.UseSqlServer(builder.Configuration.GetConnectionString("MarketManagement"));
 });
 
 builder.Services.AddDbContext<MarketContext>(options =>

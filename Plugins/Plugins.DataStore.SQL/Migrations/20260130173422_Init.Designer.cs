@@ -12,7 +12,7 @@ using Plugins.DataStore.SQL;
 namespace Plugins.DataStore.SQL.Migrations
 {
     [DbContext(typeof(MarketContext))]
-    [Migration("20260113184216_Init")]
+    [Migration("20260130173422_Init")]
     partial class Init
     {
         /// <inheritdoc />

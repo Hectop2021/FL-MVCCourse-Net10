@@ -12,7 +12,7 @@ using WebApp.Data;
 namespace WebApp.Migrations
 {
     [DbContext(typeof(AccountContext))]
-    [Migration("20260114174015_Init_Identity")]
+    [Migration("20260130192236_Init_Identity")]
     partial class Init_Identity
     {
         /// <inheritdoc />
